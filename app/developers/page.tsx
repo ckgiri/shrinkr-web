@@ -1,7 +1,8 @@
 import type { Metadata } from "next";
 import { GITHUB_URL, NPM_URL } from "@/lib/site";
 
-const title = "Shrinkr for developers – resize, compress and strip EXIF in your app";
+const title =
+  "Shrinkr for developers – resize, compress and strip EXIF in your app";
 const description =
   "Add the image tools from this site to your own app with the shrinkr npm package: resize, compress, convert and remove EXIF metadata in the browser. Zero dependencies, MIT.";
 
@@ -65,12 +66,17 @@ const clean = await stripMetadata(file); // same pixels, no GPS`,
 export default function Developers() {
   return (
     <article className="prose">
-      <p className="eyebrow">Developers</p>
-      <h1>Use Shrinkr in your app</h1>
-      <p className="lead">
-        This site is built on <a href={GITHUB_URL}>shrinkr</a>, an open-source npm package. Resize, compress and convert images in the browser before they are uploaded, and remove EXIF
-        metadata such as GPS location in the browser or in Node.js. Zero dependencies, TypeScript types included, MIT license.
-      </p>
+      <header className="hero">
+        <p className="eyebrow">Developers</p>
+        <h1>Use Shrinkr in your app</h1>
+        <p className="lead">
+          This site is built on <a href={GITHUB_URL}>shrinkr</a>, an open-source
+        npm package. Resize, compress and convert images in the browser before
+        they are uploaded, and remove EXIF metadata such as GPS location in the
+        browser or in Node.js. Zero dependencies, TypeScript types included, MIT
+          license.
+        </p>
+      </header>
 
       <div className="code-block">
         <div className="code-head">
@@ -105,14 +111,19 @@ export default function Developers() {
         <h2 id="notes">Good to know</h2>
         <ul>
           <li>
-            <code>shrinkr/browser</code> runs in a Web Worker when the browser supports <code>OffscreenCanvas</code>, and on the main thread otherwise (for example when a
-            Content-Security-Policy blocks <code>blob:</code> workers).
+            <code>shrinkr/browser</code> runs in a Web Worker when the browser
+            supports <code>OffscreenCanvas</code>, and on the main thread
+            otherwise (for example when a Content-Security-Policy blocks{" "}
+            <code>blob:</code> workers).
           </li>
           <li>
-            HEIC is decoded only where the browser can (Safari). Elsewhere, pass a <code>decode</code> function that uses a HEIC decoder of your choice.
+            HEIC is decoded only where the browser can (Safari). Elsewhere, pass
+            a <code>decode</code> function that uses a HEIC decoder of your
+            choice.
           </li>
           <li>
-            On a server, <code>shrinkr/node</code> strips metadata from uploaded files losslessly, without an image library.
+            On a server, <code>shrinkr/node</code> strips metadata from uploaded
+            files losslessly, without an image library.
           </li>
         </ul>
       </section>

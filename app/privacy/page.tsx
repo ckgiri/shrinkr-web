@@ -14,8 +14,10 @@ export const metadata: Metadata = {
 export default function Privacy() {
   return (
     <article className="prose">
-      <h1>Privacy</h1>
-      <p className="lead">Short version: your images stay on your device.</p>
+      <header className="hero">
+        <h1>Privacy</h1>
+        <p className="lead">Short version: your images stay on your device.</p>
+      </header>
 
       <h2>Your images</h2>
       <p>
