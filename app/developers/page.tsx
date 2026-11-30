@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import { GITHUB_URL, NPM_URL } from "@/lib/site";
 
-const title = "shrinkr for developers – resize, compress and strip EXIF in your app";
+const title = "Shrinkr for developers – resize, compress and strip EXIF in your app";
 const description =
   "Add the image tools from this site to your own app with the shrinkr npm package: resize, compress, convert and remove EXIF metadata in the browser. Zero dependencies, MIT.";
 
@@ -66,7 +66,7 @@ export default function Developers() {
   return (
     <article className="prose">
       <p className="eyebrow">Developers</p>
-      <h1>Use shrinkr in your app</h1>
+      <h1>Use Shrinkr in your app</h1>
       <p className="lead">
         This site is built on <a href={GITHUB_URL}>shrinkr</a>, an open-source npm package. Resize, compress and convert images in the browser before they are uploaded, and remove EXIF
         metadata such as GPS location in the browser or in Node.js. Zero dependencies, TypeScript types included, MIT license.

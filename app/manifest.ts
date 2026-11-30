@@ -3,8 +3,8 @@ import { HOME } from "@/lib/tools";
 
 export default function manifest(): MetadataRoute.Manifest {
   return {
-    name: "shrinkr – image compressor, resizer and converter",
-    short_name: "shrinkr",
+    name: "Shrinkr – image compressor, resizer and converter",
+    short_name: "Shrinkr",
     description: HOME.description,
     start_url: "/",
     scope: "/",

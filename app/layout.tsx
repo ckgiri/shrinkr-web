@@ -9,11 +9,11 @@ export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
   title: HOME.title,
   description: HOME.description,
-  applicationName: "shrinkr",
+  applicationName: "Shrinkr",
   authors: [{ name: "CK Giri", url: AUTHOR_URL }],
-  openGraph: { siteName: "shrinkr", type: "website", locale: "en" },
+  openGraph: { siteName: "Shrinkr", type: "website", locale: "en" },
   twitter: { card: "summary_large_image" },
-  appleWebApp: { title: "shrinkr", capable: true, statusBarStyle: "default" },
+  appleWebApp: { title: "Shrinkr", capable: true, statusBarStyle: "default" },
   formatDetection: { telephone: false },
 };
 
@@ -36,10 +36,10 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         </a>
         <header className="top">
           <div className="wrap top-inner">
-            <Link href="/" className="logo" aria-label="shrinkr home">
+            <Link href="/" className="logo" aria-label="Shrinkr home">
               {/* eslint-disable-next-line @next/next/no-img-element */}
               <img src="/logo-64.png" alt="" width={28} height={28} />
-              <span>shrinkr</span>
+              <span>Shrinkr</span>
             </Link>
             <nav aria-label="Image tools" className="nav">
               {nav.map((t) => (
@@ -58,7 +58,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
           <div className="wrap foot-inner">
             <div className="foot-about">
               <p>
-                <strong>shrinkr</strong> compresses, resizes and converts images, and removes EXIF metadata. Images are processed in your browser and never uploaded.
+                <strong>Shrinkr</strong> compresses, resizes and converts images, and removes EXIF metadata. Images are processed in your browser and never uploaded.
               </p>
               <p className="foot-links">
                 <span>Open source · MIT</span>

@@ -86,7 +86,7 @@ const LIMIT_FAQ: Faq = {
 export const HOME: Tool = {
   slug: "",
   name: "Image compressor",
-  title: "shrinkr – Free online image compressor, resizer and converter",
+  title: "Shrinkr – Free online image compressor, resizer and converter",
   description:
     "Compress, resize and convert JPEG, PNG and WebP images, and remove EXIF metadata such as GPS location. Free, no sign-up. Images are processed in your browser and never uploaded.",
   h1: "Compress, resize and convert images",
@@ -118,7 +118,7 @@ export const TOOLS: Tool[] = [
   {
     slug: "compress-image",
     name: "Compress",
-    title: "Compress images online – JPEG, PNG and WebP | shrinkr",
+    title: "Compress images online – JPEG, PNG and WebP | Shrinkr",
     description:
       "Reduce the file size of JPEG, PNG and WebP images in your browser. Set the quality or a target size in KB. Free, no uploads, no sign-up.",
     h1: "Compress images",
@@ -150,7 +150,7 @@ export const TOOLS: Tool[] = [
   {
     slug: "resize-image",
     name: "Resize",
-    title: "Resize images online – change width and height | shrinkr",
+    title: "Resize images online – change width and height | Shrinkr",
     description:
       "Resize JPEG, PNG and WebP images to a maximum width and height or an exact size, with crop (cover) or pad (contain). Free, in your browser, no uploads.",
     h1: "Resize images",
@@ -182,7 +182,7 @@ export const TOOLS: Tool[] = [
   {
     slug: "convert-to-webp",
     name: "To WebP",
-    title: "Convert images to WebP online – JPG and PNG to WebP | shrinkr",
+    title: "Convert images to WebP online – JPG and PNG to WebP | Shrinkr",
     description: "Convert JPG and PNG images to WebP in your browser. Smaller files with the same look. Free, no uploads, no sign-up.",
     h1: "Convert images to WebP",
     intro:
@@ -205,7 +205,7 @@ export const TOOLS: Tool[] = [
   {
     slug: "png-to-jpg",
     name: "PNG to JPG",
-    title: "Convert PNG to JPG online | shrinkr",
+    title: "Convert PNG to JPG online | Shrinkr",
     description: "Convert PNG images to JPG in your browser. Transparent areas become white. Free, no uploads, no sign-up.",
     h1: "Convert PNG to JPG",
     intro:
@@ -228,7 +228,7 @@ export const TOOLS: Tool[] = [
   {
     slug: "jpg-to-png",
     name: "JPG to PNG",
-    title: "Convert JPG to PNG online | shrinkr",
+    title: "Convert JPG to PNG online | Shrinkr",
     description: "Convert JPG images to PNG in your browser. Free, no uploads, no sign-up.",
     h1: "Convert JPG to PNG",
     intro:
@@ -251,7 +251,7 @@ export const TOOLS: Tool[] = [
   {
     slug: "webp-to-jpg",
     name: "WebP to JPG",
-    title: "Convert WebP to JPG online | shrinkr",
+    title: "Convert WebP to JPG online | Shrinkr",
     description: "Convert WebP images to JPG in your browser, for apps and sites that don't accept WebP. Free, no uploads, no sign-up.",
     h1: "Convert WebP to JPG",
     intro:
@@ -274,7 +274,7 @@ export const TOOLS: Tool[] = [
   {
     slug: "heic-to-jpg",
     name: "HEIC to JPG",
-    title: "Convert HEIC to JPG online – iPhone photos | shrinkr",
+    title: "Convert HEIC to JPG online – iPhone photos | Shrinkr",
     description:
       "Convert iPhone HEIC photos to JPG in your browser, where the browser supports HEIC (Safari). Free, no uploads, no sign-up.",
     h1: "Convert HEIC to JPG",
@@ -309,7 +309,7 @@ export const TOOLS: Tool[] = [
   {
     slug: "remove-exif",
     name: "Remove EXIF",
-    title: "Remove EXIF data from photos online – GPS, camera, date | shrinkr",
+    title: "Remove EXIF data from photos online – GPS, camera, date | Shrinkr",
     description:
       "Remove EXIF metadata such as GPS location, camera model, serial number and date from JPEG, PNG, WebP and HEIC photos, without re-compressing. Free, in your browser.",
     h1: "Remove EXIF metadata",
@@ -337,7 +337,7 @@ export const TOOLS: Tool[] = [
   {
     slug: "image-metadata-viewer",
     name: "Metadata viewer",
-    title: "Image metadata viewer – view EXIF and GPS location online | shrinkr",
+    title: "Image metadata viewer – view EXIF and GPS location online | Shrinkr",
     description:
       "See the EXIF metadata in a photo: GPS location, date taken, camera, lens, serial number and software. Free, in your browser, no uploads.",
     h1: "View image metadata",

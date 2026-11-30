@@ -1,8 +1,8 @@
 import type { Metadata } from "next";
 import { GITHUB_URL } from "@/lib/site";
 
-const title = "Privacy | shrinkr";
-const description = "shrinkr processes images in your browser. Images are never uploaded. No cookies, no accounts, no tracking.";
+const title = "Privacy | Shrinkr";
+const description = "Shrinkr processes images in your browser. Images are never uploaded. No cookies, no accounts, no tracking.";
 
 export const metadata: Metadata = {
   title: { absolute: title },
