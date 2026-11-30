@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://shrinkr.vercel.app">
+  <a href="https://shrinkr-app.vercel.app">
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ckgiri/shrinkr/main/docs/shrinkr-logo-dark.png">
       <img src="https://raw.githubusercontent.com/ckgiri/shrinkr/main/docs/shrinkr-logo.png" alt="shrinkr" width="300">
@@ -11,7 +11,7 @@
 
 The website for [shrinkr](https://github.com/ckgiri/shrinkr): a free online image compressor, resizer and converter, with EXIF metadata removal. Images are processed in the browser and never uploaded.
 
-**Live: [shrinkr.vercel.app](https://shrinkr.vercel.app)**
+**Live: [shrinkr-app.vercel.app](https://shrinkr-app.vercel.app)**
 
 It uses the published npm package: `shrinkr/browser` for resizing, compressing and converting, and `shrinkr` for reading and removing metadata.
 
@@ -66,7 +66,7 @@ cd ../shrinkr-web && npm install --no-save /tmp/shrinkr-1.0.0.tgz
 
 [![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https://github.com/ckgiri/shrinkr-web)
 
-No environment variables or secrets are needed. Optionally set `NEXT_PUBLIC_SITE_URL` (for example `https://shrinkr.dev`) so canonical URLs, the sitemap and Open Graph tags use your domain; the default is `https://shrinkr.vercel.app`.
+No environment variables or secrets are needed. Optionally set `NEXT_PUBLIC_SITE_URL` (for example `https://shrinkr.dev`) so canonical URLs, the sitemap and Open Graph tags use your domain; the default is `https://shrinkr-app.vercel.app`.
 
 ## License
 
