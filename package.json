@@ -1,0 +1,31 @@
+{
+  "name": "shrinkr-web",
+  "version": "1.0.0",
+  "private": true,
+  "description": "The shrinkr website: free image compressor, resizer, converter and EXIF remover that runs in the browser. Images are never uploaded.",
+  "license": "MIT",
+  "author": "CK Giri <ckgdev@gmail.com>",
+  "type": "module",
+  "engines": {
+    "node": ">=20.9"
+  },
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "fflate": "^0.8.3",
+    "next": "16.4.6",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "shrinkr": "^1.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.14.0",
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.3.0",
+    "typescript": "^5.8.0"
+  }
+}

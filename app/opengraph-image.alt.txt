@@ -1,0 +1,1 @@
+shrinkr: free online image compressor, resizer and converter that runs in your browser
